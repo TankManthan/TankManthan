@@ -1,105 +1,263 @@
-<!-- Profile README for @TankManthan --> 
+# 👋 Hi, I'm Manthan Tank
 
-<h1 align="center">👋 Hey there, I'm <span style="color:#00bcd4;">Manthan Tank</span></h1>
-<h3 align="center">💻 Aspiring Full-Stack Developer | 🐍 Python Enthusiast | 🌱 Lifelong Learner</h3> 
-
----
-
-### 🚀 About Me
-I'm a passionate **Full-Stack Developer** from **Junagadh, Gujarat**, pursuing my **Bachelor of Computer Applications (2022–2025)** at **SSSDIIT College**.  
-I enjoy creating efficient, scalable, and user-friendly applications using modern technologies.  
-I’m driven by curiosity, continuous learning, and a desire to turn ideas into impactful software.
-
----
-
-### 🧰 Tech Stack & Tools
+<h3 align="center">
+🚀 Aspiring Full-Stack Developer | 🐍 Python Developer | ⚙️ Odoo Developer | 🤖 AI Enthusiast
+</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-  <img src="https://img.shields.io/badge/PHP-787CB5?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/tankmanthan-703337257">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/TankManthan">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:tank.manthan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-### 💼 Featured Projects
+## 👨‍💻 About Me
 
-#### 🗣️ [Jarvis Voice Assistant](https://github.com/TankManthan/python-Jarvis-Voice-Assistant.git)
-An intelligent **Python-based voice assistant** capable of performing real-time tasks using **SpeechRecognition**, **REST APIs**, and **pyttsx3**.
+I'm a passionate **Python Developer and Full-Stack Developer** from Gujarat, India.
 
-#### 🤖 [Python Chatbot](https://github.com/TankManthan/python-Flask-chatbot.git)
-A modern, ChatGPT-styled chatbot powered by Python + Flask with live search (Wikipedia + DuckDuckGo) and smart summarization.
+I enjoy building scalable, user-friendly applications and solving real-world problems through clean and efficient code. My interests include **backend development, AI-powered applications, real-time systems, Odoo customization, and web technologies**.
 
-#### 💡 [Ai Assisted Collaborative Diagraming Tool](https://github.com/TankManthan/python-internship-project1.git)
- A collaborative whiteboard app built with FastAPI + WebSockets. Users can draw shapes, freehand strokes, or upload images.
+Currently working as a **Python Developer Trainee at NextFlow Technology**, where I focus on **Odoo development along with frontend and backend technologies**.
 
-#### 🌦️ [Real-time Urban Micro-Climate Map](https://github.com/TankManthan/python-internship-project2.git)
- A computer vision system that analyzes public webcam feeds to visualize city comfort levels (sun, wind, wetness) on a live interactive map.
- 
-#### 🛒 [Food Center](https://github.com/TankManthan/foodcenter.git)
-A responsive **e-commerce platform** built with **PHP**, **MySQL**, and **Bootstrap** for seamless product browsing, secure checkout, and admin management.
-
-#### 🎮 [Tic Tac Toe Game](https://github.com/TankManthan/js-Tic-Tac-Toe-Game.git)
-An interactive **JavaScript** game with dynamic UI, turn-based logic, and responsive layout for two-player fun.
-
-#### 📋 [Bootstrap Documentation Clone](https://github.com/TankManthan/bootstrap-bootstrapClone.git)
-A Bootstrap Documentation Clone that recreates the official “Get Started” page of Bootstrap 5.3 — all built with HTML, CSS, and JavaScript.
-
-#### 📊 [Quick Access Dashboard](https://github.com/TankManthan/bootstrap-quick-access-dashboard.git)
-Quick Access Dashboard brings together essential productivity, AI, and networking tools in one place. Explore platforms like Bootstrap, ChatGPT, GitHub, Google, and more with instant shortcuts, all designed to boost efficiency and save time.
-
-#### 🎮 [Snake Water Gun Game](https://github.com/TankManthan/python-Snake-Water-Gun.git)
-Python program implements a simple Snake-Water-Gun game, similar to Rock-Paper-Scissors. It uses the following logic: Snake (1) drinks water → Snake wins. Water (-1) douses the gun → Water wins. Gun (0) kills the snake → Gun wins.
-
-#### 🎮 [Guess Number](https://github.com/TankManthan/python-Guess_Number.git)
- Python program implements a number guessing game where the player attempts to guess a number. The player repeatedly inputs guesses until they match the target number.
+I believe in continuous learning, writing maintainable code, and transforming ideas into impactful software solutions.
 
 ---
 
-### 🧠 Experience
+## 🛠️ Technical Skills
 
-**💼 Python Developer Intern – Infotact Solution, Bengaluru (Aug 2025 – Oct 2025)**  
-Worked on **AI**, **Machine Learning**, and **real-time communication** using **WebSockets** and **asyncio**.  
-Improved backend performance and data handling in collaborative agile projects.
+### Programming Languages
 
-**💻 Python Developer Intern – EliteTech, Delhi (June 2025 – July 2025)**  
-Developed and optimized **Python automation scripts** and debugged production code.  
-Gained hands-on experience in teamwork, testing, and clean code practices.
-
----
-
-### 🎓 Education
-**Bachelor of Computer Applications (BCA)** – *SSSDIIT College, Junagadh*  
-📊 CGPA: 8.83 | Distinction with Grade A
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=TankManthan&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=TankManthan&theme=tokyonight&hide_border=true" />
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TankManthan&layout=compact&theme=tokyonight" />
+### Backend & Frameworks
+
+<p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white"/>
+</p>
+
+### Frontend Technologies
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+</p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
 ---
 
-### 🌐 Connect With Me
+# 💼 Professional Experience
+
+## 🏢 Python Developer Trainee
+
+### NextFlow Technology | Rajkot
+
+**February 2026 - Present**
+
+- Working on **Odoo development and customization**.
+- Developing backend features using Python.
+- Understanding ERP workflows and business automation.
+- Working with frontend and backend technologies to create efficient solutions.
+
+---
+
+## 🤖 Python Developer Intern
+
+### Infotact Solutions | Bengaluru
+
+**August 2025 - October 2025**
+
+Worked on AI-driven and real-time web applications.
+
+### Key Contributions:
+
+**AI-Assisted Collaborative Diagramming Tool**
+
+- Built a real-time collaborative whiteboard application.
+- Implemented drawing recognition and automatic diagram cleaning.
+- Developed backend APIs using **FastAPI**.
+- Used **React, WebSockets, and AI-based processing** for real-time collaboration.
+
+**Technologies:**
+`Python` `FastAPI` `React` `WebSockets` `AI` `Computer Vision`
+
+---
+
+**Real-Time Urban Micro-Climate Map**
+
+- Developed a computer vision pipeline for analyzing public webcam feeds.
+- Processed environmental visual data using Python and OpenCV.
+- Created an interactive visualization dashboard using Leaflet.
+
+**Technologies:**
+`Python` `OpenCV` `Computer Vision` `Leaflet`
+
+---
+
+## 💻 Python Developer Intern
+
+### EliteTech | Remote
+
+**June 2025 - July 2025**
+
+- Developed Python-based scripts and automation solutions.
+- Debugged and improved existing programs.
+- Practiced clean coding standards and software development workflows.
+- Collaborated with developers using Git-based workflows.
+
+---
+
+# 🚀 Featured Projects
+
+## 🤖 AI Assisted Collaborative Diagramming Tool
+
+A real-time collaborative whiteboard powered by AI.
+
+**Features**
+
+- Real-time multi-user drawing
+- Shape detection and alignment
+- AI-based diagram cleanup
+- WebSocket communication
+
+**Tech Stack**
+`FastAPI` `React` `Python` `WebSockets` `AI`
+
+🔗 Repository:
+https://github.com/TankManthan/python-internship-project2
+
+---
+
+## 🌦️ Real-Time Urban Micro-Climate Map
+
+Computer vision system that analyzes webcam feeds and visualizes urban comfort conditions.
+
+**Features**
+
+- Live image processing
+- Environmental analysis
+- Interactive map visualization
+
+**Tech Stack**
+`Python` `OpenCV` `Computer Vision` `Leaflet`
+
+🔗 Repository:
+https://github.com/TankManthan/python-internship-project1
+
+---
+
+## 🗣️ Jarvis Voice Assistant
+
+Python-based personal assistant capable of executing voice commands.
+
+**Features**
+
+- Speech recognition
+- Text-to-speech response
+- API integration
+
+Tech:
+`Python` `SpeechRecognition` `REST API`
+
+🔗 Repository:
+https://github.com/TankManthan/python-Jarvis-Voice-Assistant
+
+---
+
+## 💬 AI Chatbot Application
+
+ChatGPT-style chatbot built with Flask.
+
+Features:
+
+- User interaction system
+- Web search integration
+- Smart response generation
+
+Tech:
+`Python` `Flask` `APIs`
+
+🔗 Repository:
+https://github.com/TankManthan/python-Flask-chatbot
+
+---
+
+## 🛒 Food Center E-Commerce Platform
+
+Responsive shopping website with product management.
+
+Tech:
+`PHP` `MySQL` `Bootstrap`
+
+🔗 Repository:
+https://github.com/TankManthan/foodcenter
+
+---
+
+# 🎓 Education
+
+## Bachelor of Computer Applications (BCA)
+
+**Bhakta Kavi Narsinh Mehta University (BKNMU), Junagadh**
+
+2022 - 2025
+
+---
+
+# 🏆 Certifications
+
+- Python Developer Certification
+- Odoo Functional Certification
+- SQL Intermediate Certification
+- Introduction to Programming Using Python
+- Introduction to SQL
+
+---
+
+# 📊 GitHub Analytics
+
 <p align="center">
-  <a href="mailto:tank.manthan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/tank-manthan-703337257/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/TankManthan"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<img src="https://github-readme-stats.vercel.app/api?username=TankManthan&show_icons=true&theme=tokyonight"/>
+
+<img src="https://github-readme-streak-stats.demolab.com/?user=TankManthan&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TankManthan&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
 
-⭐ *“Code with logic, design with heart, and build with purpose.”*
+# 📫 Connect With Me
+
+📧 Email: [tank.manthan@gmail.com](mailto:tank.manthan@gmail.com)
+💼 LinkedIn: https://www.linkedin.com/in/tankmanthan-703337257
+🐙 GitHub: https://github.com/TankManthan
+
+---
+
+⭐ **"Building software with logic, creativity, and purpose."**
