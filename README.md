@@ -87,64 +87,46 @@ I believe in continuous learning, writing maintainable code, and transforming id
 
 # 💼 Professional Experience
 
-## 🏢 Python Developer Trainee
-
-### NextFlow Technology | Rajkot
-
-**February 2026 - Present**
-
-- Working on **Odoo development and customization**.
-- Developing backend features using Python.
-- Working with Odoo ORM, models, views, access controls, and POS.
-- Debugging and developing solutions based on requirements.
-- Understanding ERP workflows and business automation.
-- Working with frontend and backend technologies to create efficient solutions.
-
----
-
-## 🤖 Python Developer Intern
-
-### Infotact Solutions | Bengaluru
-
-**August 2025 - October 2025**
-
-Worked on AI-driven and real-time web applications.
-
-### Key Contributions:
-
-**AI-Assisted Collaborative Diagramming Tool**
-
-- Built a real-time collaborative whiteboard application.
-- Implemented drawing recognition and automatic diagram cleaning.
-- Developed backend APIs using **FastAPI**.
-- Used **React, WebSockets, and AI-based processing** for real-time collaboration.
-
-**Technologies:**
-`Python` `FastAPI` `React` `WebSockets` `AI` `Computer Vision`
-
----
-
-**Real-Time Urban Micro-Climate Map**
-
-- Developed a computer vision pipeline for analyzing public webcam feeds.
-- Processed environmental visual data using Python and OpenCV.
-- Created an interactive visualization dashboard using Leaflet.
-
-**Technologies:**
-`Python` `OpenCV` `Computer Vision` `Leaflet`
-
----
-
-## 💻 Python Developer Intern
-
-### EliteTech | Remote
-
-**June 2025 - July 2025**
-
-- Developed Python-based scripts and automation solutions.
-- Debugged and improved existing programs.
-- Practiced clean coding standards and software development workflows.
-- Collaborated with developers using Git-based workflows.
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>🏢 Python Developer Trainee</h3>
+<b>NextFlow Technology | Rajkot</b><br/>
+<sub>📅 Feb 2026 - Present</sub>
+<ul>
+<li>Odoo development and customization</li>
+<li>ORM, models, views, access controls and POS</li>
+<li>Python backend, frontend work and debugging</li>
+<li>ERP workflows and business automation</li>
+</ul>
+<code>Python</code> <code>Odoo</code> <code>XML</code>
+</td>
+<td width="33%" valign="top">
+<h3>🤖 Python Developer Intern</h3>
+<b>Infotact Solutions | Bengaluru</b><br/>
+<sub>📅 Aug 2025 - Oct 2025</sub>
+<ul>
+<li>Real-time AI collaborative whiteboard</li>
+<li>Drawing recognition and diagram cleanup</li>
+<li>FastAPI backend with React and WebSockets</li>
+<li>Urban micro-climate map from webcam feeds</li>
+</ul>
+<code>FastAPI</code> <code>React</code> <code>OpenCV</code> <code>Leaflet</code>
+</td>
+<td width="33%" valign="top">
+<h3>💻 Python Developer Intern</h3>
+<b>EliteTech | Remote</b><br/>
+<sub>📅 Jun 2025 - Jul 2025</sub>
+<ul>
+<li>Python scripts and automation</li>
+<li>Debugged and improved programs</li>
+<li>Practiced clean coding standards</li>
+<li>Git-based team collaboration</li>
+</ul>
+<code>Python</code> <code>Git</code>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -272,7 +254,7 @@ https://github.com/TankManthan/foodcenter
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TankManthan&layout=compact&theme=tokyonight"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TankManthan&theme=tokyonight"/>
 </p>
 
 ---
