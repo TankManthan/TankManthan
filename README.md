@@ -1,270 +1,41 @@
-# 👋 Hi, I'm Manthan Tank
-
-<h3 align="center">
-🚀 Aspiring Full-Stack Developer | 🐍 Python Developer | ⚙️ Odoo Developer | 🤖 AI Enthusiast
-</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/tankmanthan-703337257">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/TankManthan">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:tank.manthan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 👨‍💻 About Me
-
-I'm a passionate **Python and Odoo ERP Developer** from Gujarat, India, with hands-on experience in developing and customizing business applications.
-
-I enjoy building scalable, user-friendly applications and solving real-world problems through clean and efficient code. My interests include **backend development, AI-powered applications, real-time systems, Odoo customization, and web technologies**.
-
-Currently working as a **Python Developer Trainee at NextFlow Technology**, where I work with **Odoo ORM, models, views, access controls, POS, debugging, and core business workflows**.
-
-I believe in continuous learning, writing maintainable code, and transforming ideas into impactful software solutions.
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/XML-005FAD?style=for-the-badge&logo=xml&logoColor=white"/>
-</p>
-
-### Backend & Frameworks
-
-<p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Odoo_ERP-714B67?style=for-the-badge&logo=odoo&logoColor=white"/>
-<img src="https://img.shields.io/badge/Point_of_Sale-714B67?style=for-the-badge&logo=odoo&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/asyncio-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-### Frontend Technologies
-
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-</p>
-
-### Databases
-
-<p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
-
-### Tools & Technologies
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge"/>
-</p>
-
-### Soft Skills
-
-`Communication` `Teamwork` `Problem Solving` `Time Management`
-
----
-
-# 💼 Professional Experience
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<h3>🏢 Python Developer Trainee</h3>
-<b>NextFlow Technology | Rajkot</b><br/>
-<sub>📅 Feb 2026 - Present</sub>
-<ul>
-<li>Odoo development and customization</li>
-<li>ORM, models, views, access controls and POS</li>
-<li>Python backend, frontend work and debugging</li>
-<li>ERP workflows and business automation</li>
-</ul>
-<code>Python</code> <code>Odoo</code> <code>XML</code>
-</td>
-<td width="33%" valign="top">
-<h3>🤖 Python Developer Intern</h3>
-<b>Infotact Solutions | Bengaluru</b><br/>
-<sub>📅 Aug 2025 - Oct 2025</sub>
-<ul>
-<li>Real-time AI collaborative whiteboard</li>
-<li>Drawing recognition and diagram cleanup</li>
-<li>FastAPI backend with React and WebSockets</li>
-<li>Urban micro-climate map from webcam feeds</li>
-</ul>
-<code>FastAPI</code> <code>React</code> <code>OpenCV</code> <code>Leaflet</code>
-</td>
-<td width="33%" valign="top">
-<h3>💻 Python Developer Intern</h3>
-<b>EliteTech | Remote</b><br/>
-<sub>📅 Jun 2025 - Jul 2025</sub>
-<ul>
-<li>Python scripts and automation</li>
-<li>Debugged and improved programs</li>
-<li>Practiced clean coding standards</li>
-<li>Git-based team collaboration</li>
-</ul>
-<code>Python</code> <code>Git</code>
-</td>
-</tr>
-</table>
-
----
-
-# 🚀 Featured Projects
-
-## 🤖 AI Assisted Collaborative Diagramming Tool
-
-A real-time collaborative whiteboard powered by AI.
-
-**Features**
-
-- Real-time multi-user drawing
-- Shape detection and alignment
-- AI-based diagram cleanup
-- WebSocket communication
-
-**Tech Stack**
-`FastAPI` `React` `Python` `WebSockets` `AI`
-
-🔗 Repository:
-https://github.com/TankManthan/python-internship-project2
-
----
-
-## 🌦️ Real-Time Urban Micro-Climate Map
-
-Computer vision system that analyzes webcam feeds and visualizes urban comfort conditions.
-
-**Features**
-
-- Live image processing
-- Environmental analysis
-- Interactive map visualization
-
-**Tech Stack**
-`Python` `OpenCV` `Computer Vision` `Leaflet`
-
-🔗 Repository:
-https://github.com/TankManthan/python-internship-project1
-
----
-
-## 🗣️ Jarvis Voice Assistant
-
-Python-based personal assistant capable of executing voice commands.
-
-**Features**
-
-- Speech recognition
-- Text-to-speech response
-- API integration (YouTube, Wikipedia, weather)
-
-Tech:
-`Python` `SpeechRecognition` `pyttsx3` `REST API`
-
-🔗 Repository:
-https://github.com/TankManthan/python-Jarvis-Voice-Assistant
-
----
-
-## 💬 AI Chatbot Application
-
-ChatGPT-style chatbot built with Flask.
-
-Features:
-
-- User interaction system
-- Web search integration
-- Smart response generation
-
-Tech:
-`Python` `Flask` `APIs`
-
-🔗 Repository:
-https://github.com/TankManthan/python-Flask-chatbot
-
----
-
-## 🛒 Food Center E-Commerce Platform
-
-Responsive shopping website with product management.
-
-Tech:
-`PHP` `MySQL` `Bootstrap`
-
-🔗 Repository:
-https://github.com/TankManthan/foodcenter
-
----
-
-# 🎓 Education
-
-## Bachelor of Computer Applications (BCA)
-
-**Bhakta Kavi Narsinh Mehta University (BKNMU), Junagadh**
-
-2022 - 2025 | CGPA: 8.83 | Distinction with A
-
-## Higher Secondary (Commerce)
-
-**G.H.S.E.B**
-
-2021 - 2022 | 98.19 PR
-
----
-
-# 🏆 Certifications
-
-- Odoo Functional Certification (2026)
-- Python Certificate, HackerRank (2026)
-- Python Developer, SoloLearn (2025)
-- SQL Intermediate (2025)
-- Prompt Engineering (2025)
-- Machine Learning for Beginners (2025)
-- Introduction to Programming Using Python
-- Introduction to SQL
-
----
-
-# 📊 GitHub Highlights
-
-<p align="center">
-<img src="https://img.shields.io/github/followers/TankManthan?style=for-the-badge&logo=github"/>
-<img src="https://img.shields.io/github/stars/TankManthan?style=for-the-badge&logo=github"/>
-</p>
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TankManthan&theme=tokyonight"/>
-</p>
-
----
-
-# 📫 Connect With Me
-
-📧 Email: [tank.manthan@gmail.com](mailto:tank.manthan@gmail.com)
-💼 LinkedIn: https://www.linkedin.com/in/tankmanthan-703337257
-🐙 GitHub: https://github.com/TankManthan
-
----
-
-⭐ **"Building software with logic, creativity, and purpose."**
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manthan Tank | Python and Odoo Developer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap"><style>
+:root{--bg:#f3f5f9;--card:#fff;--ink:#172033;--mute:#5b6679;--line:#dfe4ee;--acc:#3451d1;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1524;--card:#171f32;--ink:#e8ecf6;--mute:#9ca7bd;--line:#2a344c;--acc:#8ea2ff;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 Manrope,system-ui,sans-serif;display:grid;grid-template-columns:200px minmax(0,1fr)}
+a{color:var(--acc);text-decoration:none}a:focus-visible,.rail:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+nav{position:sticky;top:0;height:100vh;background:var(--card);border-right:1px solid var(--line);padding:20px 12px}
+nav strong{display:block;padding:0 10px 16px}nav a{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;color:var(--mute)}nav a:hover{background:var(--bg);color:var(--acc)}nav i{width:18px}
+main{padding:20px;max-width:1100px;width:100%;margin:auto}
+header,footer,.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}h1{font-size:1.5rem;line-height:1.2}
+.links{display:flex;flex-wrap:wrap;gap:8px}.links a{border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:.85rem}i{margin-right:6px}
+section{margin-top:28px}h2{font-size:1.15rem;margin-bottom:12px}h2 i,h3 i{color:var(--acc)}h3{font-size:1rem;margin-bottom:8px}
+p+p{margin-top:8px}ul{padding-left:18px;margin:8px 0}.sub{color:var(--mute);font-size:.87rem}hr{border:0;border-top:1px solid var(--line);margin:16px 0}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.tags span{border:1px solid var(--line);border-radius:6px;padding:1px 9px;font-size:.8rem}
+.time{list-style:none;padding:0}.time>li{display:grid;grid-template-columns:150px 1fr;gap:28px;position:relative;padding-bottom:14px}
+.time>li:before{content:"";position:absolute;left:163px;top:0;bottom:0;width:2px;background:var(--line)}
+.time>li:after{content:"";position:absolute;left:158px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+time{padding-top:17px;font-size:.85rem;font-weight:700;text-align:right}
+.rail{display:grid;grid-template-rows:repeat(2,auto);grid-auto-flow:column;grid-auto-columns:min(360px,85%);gap:12px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--acc) var(--line)}
+.rail article{display:flex;flex-direction:column;scroll-snap-align:start}.repo{margin-top:auto;padding-top:12px;font-weight:700}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}.pair section{display:flex;flex-direction:column}.pair .card{flex:1}
+.gh{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}.gh img{max-width:100%}
+footer{margin-top:28px;text-align:center}footer .links{justify-content:center;margin:12px 0}
+@media(max-width:760px){body{display:block}nav{position:static;height:auto;display:flex;overflow-x:auto;padding:8px;border:0}nav strong,nav span{display:none}main{padding:12px}.pair{grid-template-columns:1fr}.time>li{display:block;padding-left:24px}.time>li:before{left:5px}.time>li:after{left:0;top:6px}time{display:block;text-align:left;padding:0 0 6px}}
+</style></head><body>
+<nav aria-label="Sections"><strong>Manthan Tank</strong><a href="#about"><i class="fa-solid fa-user" aria-hidden="true"></i><span>About</span></a><a href="#skills"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>Skills</span></a><a href="#experience"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>Experience</span></a><a href="#projects"><i class="fa-solid fa-folder-open" aria-hidden="true"></i><span>Projects</span></a><a href="#education"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Education</span></a><a href="#github"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i><span>GitHub</span></a></nav><main>
+<header><div><h1>Manthan Tank</h1><p class="sub">Aspiring Full-Stack Developer | Python Developer | Odoo Developer | AI Enthusiast</p></div><div class="links"><a href="mailto:tank.manthan@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>tank.manthan@gmail.com</a><a href="tel:+917862001186"><i class="fa-solid fa-phone" aria-hidden="true"></i>+91 7862001186</a><a href="https://www.linkedin.com/in/tankmanthan-703337257"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a><a href="https://github.com/TankManthan"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></div></header>
+<section id="about" class=""><h2><i class="fa-solid fa-user" aria-hidden="true"></i>About Me</h2><div class="card"><p>I'm a passionate <b>Python and Odoo ERP Developer</b> from Gujarat, India, with hands-on experience in developing and customizing business applications.</p>
+<p>I enjoy building scalable, user-friendly applications and solving real-world problems through clean and efficient code. My interests include <b>backend development, AI-powered applications, real-time systems, Odoo customization, and web technologies</b>.</p>
+<p>Currently working as a <b>Python Developer Trainee at NextFlow Technology</b>, where I work with <b>Odoo ORM, models, views, access controls, POS, debugging, and core business workflows</b>.</p>
+<p>I believe in continuous learning, writing maintainable code, and transforming ideas into impactful software solutions.</p></div></section>
+<section id="skills" class=""><h2><i class="fa-solid fa-layer-group" aria-hidden="true"></i>Technical Skills</h2><div class="grid"><div class="card"><h3><i class="fa-solid fa-code" aria-hidden="true"></i>Programming Languages</h3><div class="tags"><span>Python</span><span>JavaScript</span><span>PHP</span><span>SQL</span><span>XML</span></div></div><div class="card"><h3><i class="fa-solid fa-server" aria-hidden="true"></i>Backend & Frameworks</h3><div class="tags"><span>FastAPI</span><span>Flask</span><span>Odoo ERP</span><span>Point of Sale</span><span>WebSockets</span><span>asyncio</span></div></div><div class="card"><h3><i class="fa-solid fa-display" aria-hidden="true"></i>Frontend Technologies</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>Tailwind CSS</span></div></div><div class="card"><h3><i class="fa-solid fa-database" aria-hidden="true"></i>Databases</h3><div class="tags"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span></div></div><div class="card"><h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>Tools & Technologies</h3><div class="tags"><span>Git</span><span>GitHub</span><span>OpenCV</span><span>MS Excel</span></div></div><div class="card"><h3><i class="fa-solid fa-users" aria-hidden="true"></i>Soft Skills</h3><div class="tags"><span>Communication</span><span>Teamwork</span><span>Problem Solving</span><span>Time Management</span></div></div></div></section>
+<section id="experience" class=""><h2><i class="fa-solid fa-briefcase" aria-hidden="true"></i>Professional Experience</h2><ol class="time"><li><time>Feb 2026 - Present</time><div class="card"><h3>Python Developer Trainee</h3><p class="sub">NextFlow Technology | Rajkot</p><ul><li>Odoo development and customization</li><li>ORM, models, views, access controls and POS</li><li>Python backend, frontend work and debugging</li><li>ERP workflows and business automation</li></ul><div class="tags"><span>Python</span><span>Odoo</span><span>XML</span></div></div></li><li><time>Aug 2025 - Oct 2025</time><div class="card"><h3>Python Developer Intern</h3><p class="sub">Infotact Solutions | Bengaluru</p><ul><li>Real-time AI collaborative whiteboard</li><li>Drawing recognition and diagram cleanup</li><li>FastAPI backend with React and WebSockets</li><li>Urban micro-climate map from webcam feeds</li></ul><div class="tags"><span>FastAPI</span><span>React</span><span>OpenCV</span><span>Leaflet</span></div></div></li><li><time>Jun 2025 - Jul 2025</time><div class="card"><h3>Python Developer Intern</h3><p class="sub">EliteTech | Remote</p><ul><li>Python scripts and automation</li><li>Debugged and improved programs</li><li>Practiced clean coding standards</li><li>Git-based team collaboration</li></ul><div class="tags"><span>Python</span><span>Git</span></div></div></li></ol></section>
+<section id="projects" class=""><h2><i class="fa-solid fa-folder-open" aria-hidden="true"></i>Featured Projects</h2><div class="rail" tabindex="0" aria-label="Projects, scroll sideways"><article class="card"><h3><i class="fa-solid fa-diagram-project" aria-hidden="true"></i>AI Assisted Collaborative Diagramming Tool</h3><p>A real-time collaborative whiteboard powered by AI.</p><ul><li>Real-time multi-user drawing</li><li>Shape detection and alignment</li><li>AI-based diagram cleanup</li><li>WebSocket communication</li></ul><div class="tags"><span>FastAPI</span><span>React</span><span>Python</span><span>WebSockets</span><span>AI</span></div><a class="repo" href="https://github.com/TankManthan/python-internship-project2"><i class="fa-brands fa-github" aria-hidden="true"></i>Repository</a></article><article class="card"><h3><i class="fa-solid fa-cloud-sun" aria-hidden="true"></i>Real-Time Urban Micro-Climate Map</h3><p>Computer vision system that analyzes webcam feeds and visualizes urban comfort conditions.</p><ul><li>Live image processing</li><li>Environmental analysis</li><li>Interactive map visualization</li></ul><div class="tags"><span>Python</span><span>OpenCV</span><span>Computer Vision</span><span>Leaflet</span></div><a class="repo" href="https://github.com/TankManthan/python-internship-project1"><i class="fa-brands fa-github" aria-hidden="true"></i>Repository</a></article><article class="card"><h3><i class="fa-solid fa-microphone" aria-hidden="true"></i>Jarvis Voice Assistant</h3><p>Python-based personal assistant capable of executing voice commands.</p><ul><li>Speech recognition</li><li>Text-to-speech response</li><li>API integration (YouTube, Wikipedia, weather)</li></ul><div class="tags"><span>Python</span><span>SpeechRecognition</span><span>pyttsx3</span><span>REST API</span></div><a class="repo" href="https://github.com/TankManthan/python-Jarvis-Voice-Assistant"><i class="fa-brands fa-github" aria-hidden="true"></i>Repository</a></article><article class="card"><h3><i class="fa-solid fa-comments" aria-hidden="true"></i>AI Chatbot Application</h3><p>ChatGPT-style chatbot built with Flask.</p><ul><li>User interaction system</li><li>Web search integration</li><li>Smart response generation</li></ul><div class="tags"><span>Python</span><span>Flask</span><span>APIs</span></div><a class="repo" href="https://github.com/TankManthan/python-Flask-chatbot"><i class="fa-brands fa-github" aria-hidden="true"></i>Repository</a></article><article class="card"><h3><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>Food Center E-Commerce Platform</h3><p>Responsive shopping website with product management.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div><a class="repo" href="https://github.com/TankManthan/foodcenter"><i class="fa-brands fa-github" aria-hidden="true"></i>Repository</a></article></div></section>
+<div class="pair"><section id="education" class=""><h2><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Education</h2><div class="card"><h3>Bachelor of Computer Applications (BCA)</h3><p>Bhakta Kavi Narsinh Mehta University (BKNMU), Junagadh</p><p class="sub">2022 - 2025 | CGPA: 8.83 | Distinction with A</p><hr><h3>Higher Secondary (Commerce)</h3><p>G.H.S.E.B</p><p class="sub">2021 - 2022 | 98.19 PR</p></div></section><section id="certificates" class=""><h2><i class="fa-solid fa-certificate" aria-hidden="true"></i>Certifications</h2><div class="card"><ul><li>Odoo Functional Certification (2026)</li><li>Python Certificate, HackerRank (2026)</li><li>Python Developer, SoloLearn (2025)</li><li>SQL Intermediate (2025)</li><li>Prompt Engineering (2025)</li><li>Machine Learning for Beginners (2025)</li><li>Introduction to Programming Using Python</li><li>Introduction to SQL</li></ul></div></section></div>
+<section id="github" class=""><h2><i class="fa-solid fa-chart-simple" aria-hidden="true"></i>GitHub Highlights</h2><div class="card gh"><img alt="GitHub followers" src="https://img.shields.io/github/followers/TankManthan?style=for-the-badge&logo=github"><img alt="GitHub stars" src="https://img.shields.io/github/stars/TankManthan?style=for-the-badge&logo=github"><img alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TankManthan&theme=tokyonight"></div></section>
+<footer><h2>Connect With Me</h2><div class="links"><a href="mailto:tank.manthan@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>tank.manthan@gmail.com</a><a href="tel:+917862001186"><i class="fa-solid fa-phone" aria-hidden="true"></i>+91 7862001186</a><a href="https://www.linkedin.com/in/tankmanthan-703337257"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a><a href="https://github.com/TankManthan"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></div><p class="sub">"Building software with logic, creativity, and purpose."</p></footer>
+</main></body></html>
